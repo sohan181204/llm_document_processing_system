@@ -1,0 +1,43 @@
+2025-08-05 20:57:23,212 - app.main - INFO - Starting up LLM Document Processing System...
+2025-08-05 20:57:23,370 - app.main - INFO - Starting up LLM Document Processing System...
+2025-08-05 20:57:23,462 - app.main - INFO - Starting up LLM Document Processing System...
+2025-08-05 20:57:23,985 - app.main - INFO - Starting up LLM Document Processing System...
+2025-08-05 20:59:30,746 - app.main - INFO - Starting up LLM Document Processing System...
+2025-08-05 21:34:23,623 - app.services.document_processor - INFO - Successfully processed document: BAJHLIP23020V012223_1.pdf
+2025-08-05 21:34:23,634 - app.api.v1.documents - INFO - Successfully uploaded and processed document: BAJHLIP23020V012223_1.pdf
+2025-08-05 21:35:35,837 - app.services.document_processor - INFO - Successfully processed document: BAJHLIP23020V012223_1.pdf
+2025-08-05 21:35:35,840 - app.api.v1.documents - INFO - Successfully uploaded and processed document: BAJHLIP23020V012223_1.pdf
+2025-08-05 21:50:16,290 - app.main - INFO - Starting up LLM Document Processing System...
+2025-08-05 22:18:48,271 - app.main - INFO - Starting up LLM Document Processing System...
+2025-08-05 22:20:25,757 - app.main - INFO - Starting up LLM Document Processing System...
+2025-08-05 22:20:41,946 - app.main - INFO - Starting up LLM Document Processing System...
+2025-08-05 22:23:07,694 - app.main - INFO - Starting up LLM Document Processing System...
+2025-08-05 22:37:57,022 - app.services.document_processor - INFO - Successfully processed document: canara_epassbook_2025-07-06 16_32_51.228374.pdf
+2025-08-05 22:37:57,119 - app.api.v1.documents - INFO - Successfully uploaded and processed document: canara_epassbook_2025-07-06 16_32_51.228374.pdf
+2025-08-05 22:42:03,104 - app.services.document_processor - INFO - Successfully processed document: BAJHLIP23020V012223_1.pdf
+2025-08-05 22:42:03,107 - app.api.v1.documents - INFO - Successfully uploaded and processed document: BAJHLIP23020V012223_1.pdf
+2025-08-05 22:42:09,305 - app.services.document_processor - INFO - Successfully processed document: BAJHLIP23020V012223_1.pdf
+2025-08-05 22:42:09,307 - app.api.v1.documents - INFO - Successfully uploaded and processed document: BAJHLIP23020V012223_1.pdf
+2025-08-05 22:42:22,462 - app.services.document_processor - INFO - Successfully processed document: BAJHLIP23020V012223_1.pdf
+2025-08-05 22:42:22,466 - app.api.v1.documents - INFO - Successfully uploaded and processed document: BAJHLIP23020V012223_1.pdf
+2025-08-05 22:42:27,230 - app.services.document_processor - INFO - Successfully processed document: canara_epassbook_2025-07-06 16_32_51.228374.pdf
+2025-08-05 22:42:27,232 - app.api.v1.documents - INFO - Successfully uploaded and processed document: canara_epassbook_2025-07-06 16_32_51.228374.pdf
+2025-08-05 22:44:11,264 - app.services.document_processor - INFO - Successfully processed document: canara_epassbook_2025-07-06 16_32_51.228374.pdf
+2025-08-05 22:44:11,265 - app.api.v1.documents - INFO - Successfully uploaded and processed document: canara_epassbook_2025-07-06 16_32_51.228374.pdf
+2025-08-05 22:44:19,930 - app.services.document_processor - INFO - Successfully processed document: Booking website frontend details.pdf
+2025-08-05 22:44:19,932 - app.api.v1.documents - INFO - Successfully uploaded and processed document: Booking website frontend details.pdf
+2025-08-05 22:46:11,804 - app.services.document_processor - INFO - Successfully processed document: Booking website frontend details.pdf
+2025-08-05 22:46:11,806 - app.api.v1.documents - INFO - Successfully uploaded and processed document: Booking website frontend details.pdf
+2025-08-05 22:48:20,860 - app.services.document_processor - INFO - Successfully processed document: Booking website frontend details.pdf
+2025-08-05 22:48:20,925 - app.api.v1.documents - INFO - Successfully uploaded and processed document: Booking website frontend details.pdf
+2025-08-05 22:49:20,336 - app.main - INFO - Shutting down...
+2025-08-05 22:49:24,178 - app.main - INFO - Starting up LLM Document Processing System...
+2025-08-05 22:51:57,667 - app.services.document_processor - INFO - Successfully processed document: Booking website frontend details.pdf
+2025-08-05 22:51:57,676 - app.api.v1.documents - INFO - Successfully uploaded and processed document: Booking website frontend details.pdf
+2025-08-05 22:54:21,028 - app.main - INFO - Shutting down...
+2025-08-05 23:01:36,410 - app.services.document_processor - INFO - Successfully processed document: Booking website frontend details.pdf
+2025-08-05 23:01:36,417 - app.api.v1.documents - INFO - Successfully uploaded and processed document: Booking website frontend details.pdf
+2025-08-05 23:02:40,526 - app.services.document_processor - INFO - Successfully processed document: canara_epassbook_2025-07-06 16_32_51.228374.pdf
+2025-08-05 23:02:40,528 - app.api.v1.documents - INFO - Successfully uploaded and processed document: canara_epassbook_2025-07-06 16_32_51.228374.pdf
+2025-08-05 23:05:26,931 - app.services.document_processor - INFO - Successfully processed document: BAJHLIP23020V012223_1.pdf
+2025-08-05 23:05:26,934 - app.api.v1.documents - INFO - Successfully uploaded and processed document: BAJHLIP23020V012223_1.pdf
